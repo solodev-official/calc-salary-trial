@@ -1,0 +1,6 @@
+{
+  "name": "Calc & Salary",
+  "description": "Offline pastel fintech calculator and take-home salary estimator with yearly, monthly, and hourly conversion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
